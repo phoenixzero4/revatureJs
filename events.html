@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+</head>
+<body>
+
+<div>
+    <main>
+        <h1><button>Click Me</button></h1>
+    </main>
+</div>
+   <script>
+        const mainElement = document.querySelector("main");
+        const divElement = document.querySelector("div");
+        const buttonElement = document.querySelector("button");
+
+        /* The addEventListener method takes in two parameters: the type of event to listen for, and a callback function to execute when that event occurs. 
+        
+        When multiple elements have event listeners for the same event, the event will propagate through the DOM in a specific order: first, it will trigger the event on the target element (the one that was clicked), then it will propagate up to its parent elements, and so on, until it reaches the root of the document. This is known as event bubbling.
+        */
+
+        buttonElement.addEventListener('click', (event) => {
+            alert("Button was clicked");
+        });
+
+        divElement.addEventListener('click', (event) => {
+            alert("Div was clicked");
+        });
+
+        mainElement.addEventListener('click', (event) => {
+            alert("Main was clicked");
+        });
+
+
+    </script>
+
+</body>
+</html>

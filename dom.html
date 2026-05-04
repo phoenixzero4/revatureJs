@@ -1,0 +1,48 @@
+<!Doctype html>
+<html lang='en'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name="" viewport" content="width=device-width, initial-scale = 1.0">
+    <title>DOM</title>
+</head>
+
+<body>
+    <h1 id="dogsHeader"> These are my dogs</h1>
+    <div id="favoritesDiv">
+        <ul id="favoriteDogsList">
+            <li id="one">Flat Coated Retriever</li>
+            <li id="two">Border Collie</li>
+            <li id="three">Blue Heeler</li>
+        </ul>
+    </div>
+</body>
+
+<script>
+    /* If you need to interact with a web element via JS, targeting it by its ID selector is the most efficient way to do so. */
+    console.log(dogsHeader);
+
+    const doglist = document.querySelectorAll("favoriteDogsList");
+
+    for (const element of doglist) {
+        console.log(element);
+    }
+
+    const favoriteDogsList = document.getElementById("favoriteDogsList");
+    const dogFour = document.createElement("li");
+    dogFour.textContent = "German Shepherd";
+    dogFour.id = "four";
+    favoriteDogsList.appendChild(dogFour);
+
+    for (const item of listItems) {
+        console.log(item);
+    }
+
+
+
+
+
+
+</script>
+
+</html>
